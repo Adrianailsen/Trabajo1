@@ -1,0 +1,44 @@
+.contenedor{
+    background-color: black;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "titulo titulo titulo"
+                         "menu  menu  menu"
+                         "cartilla cartilla2 carusel"
+                         "pie  pie  pie";
+}
+.titulo{
+    background-color: aqua;
+    grid-area: titulo;
+}
+.menu{
+    background-color: blue;
+    grid-area: menu;
+}
+.cartilla{
+    background-color: blueviolet;
+    grid-area: cartilla;
+}
+.cartilla2{
+    background-color: brown;
+    grid-area: cartilla2;
+}
+.carusel{
+    background-color: aquamarine;
+    grid-area: carusel;
+}
+.pie{
+    background-color: azure;
+    grid-area: pie;
+}
+h3{
+    text-align: center;
+    color: blue;
+    font-family:Times;
+}
+h1{
+    text-align: center;
+    font-family:Times ;
+}
